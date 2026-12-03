@@ -50,7 +50,8 @@ the element legend and support for Quantum ESPRESSO `ibrav` other than 0 in both
 the Windows installer and tagged source. These pages follow `main`. See the
 [release and feature status](HANDOFF.md#current-project-status) for details.
 
-- [Install and launch](guide/install.md) on Linux Mint or macOS.
+- [Install and launch](guide/install.md) on Linux Mint, macOS, or Windows (with the
+  [installer](guide/install.md#windows-the-installer-recommended)).
 - Follow [Your first crystal figure](guide/first-figure.md) using the built-in SrTiO3 sample.
 - Find [controls](guide/controls.md), [supported formats](FORMATS.md), and
   [rendering instructions](guide/rendering.md); save a figure with a self-contained
