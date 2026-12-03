@@ -30,12 +30,17 @@ renders it again later.
 
 It has two faces that share one scene model and one renderer:
 
-- a **desktop application** (PySide6 + VTK) to open a structure, frame it, and design
-  its look interactively, with a live view and a POV-Ray preview;
-- a **command line** that renders without a window, from a terminal, a script, or a
-  remote machine: apply a saved style to any structure, choose the view and scale, and
-  render whole series of structures from one JSON manifest, for high-throughput figure
-  production.
+- **One figure, designed by eye: the desktop application** (PySide6 + VTK). Open a
+  structure, frame it, and design its look interactively, with a live view and a
+  POV-Ray preview. *First steps:* [install](#install) (on Windows, the
+  [installer](#windows-the-installer-recommended)), open your POSCAR, CIF, or pw.x
+  file, and follow [Your first crystal figure](docs/guide/first-figure.md).
+- **Many figures, from a script: the command line.** Render without a window, from a
+  terminal, a script, or a remote machine: apply a saved style to any structure, choose
+  the view and scale, and render whole series of structures from one JSON manifest,
+  for high-throughput figure production. *First steps:* [install](#install), try the
+  [command-line examples](#command-line-examples), then
+  [render a series from a manifest](docs/guide/examples.md#render-a-series-from-a-manifest).
 
 A look designed in the window can be saved as a style and reused unchanged on the
 command line, so figures made by hand and figures made in bulk match.
