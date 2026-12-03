@@ -2,6 +2,14 @@
 
 ![Ycrystal logo: a Y-shaped molecule next to the word crystal](assets/logo_horizontal.png){ width="480" }
 
+[![Three views of the same SrTiO₃ unit cell. The original is on the left, a metallic render with a TiO₆ outline is in the middle, and a render with metallic Sr, glass Ti, and translucent blue TiO₆ faces is on the right.](assets/perovskite-comparison.webp)](assets/perovskite-comparison.webp)
+
+All three Ycrystal renders share the same camera and show equivalent atoms on the
+cell boundary. The left panel shows the default view. The middle panel uses
+metallic finishes and side lighting, hides Sr–O bonds, and outlines the TiO₆ octahedron.
+The right panel uses glass for Ti and fills the octahedron with translucent blue
+faces. [Regenerate the default view](development/documentation.md#visual-assets).
+
 Ycrystal prepares reproducible crystal-structure figures and renders them with
 [POV-Ray](https://www.povray.org/), on Linux, macOS, and Windows. There are two ways in,
 sharing one scene model and one renderer:
@@ -16,6 +24,13 @@ sharing one scene model and one renderer:
   from one JSON manifest. *First steps:* [install](guide/install.md), then
   [render without a window](guide/examples.md#render-without-a-window) and
   [render a series from a manifest](guide/examples.md#render-a-series-from-a-manifest).
+
+**Why Ycrystal, if you already use VESTA?** For figures you must reproduce or make in
+bulk: a [style](guide/examples.md#apply-a-style-from-the-command-line) saved once is
+applied unchanged to other structures, whole
+[series render from a script](guide/examples.md#render-a-series-from-a-manifest)
+without a display, and each figure can be saved as a
+[snapshot](guide/reproducibility.md) that renders it again later.
 
 **Early development.** You can open POSCAR/CONTCAR, CIF, and Quantum ESPRESSO
 inputs ([any `ibrav`](guide/qe-lattices.md)), save self-contained `.ycrystal` projects,
@@ -44,14 +59,6 @@ the Windows installer and tagged source. These pages follow `main`. See the
   [Python examples](development/examples.md), or consult the [API reference](reference/index.md).
 - See [troubleshooting and limitations](guide/troubleshooting.md) and the
   [progress record and roadmap](PROGRESS.md) for the current scope and evidence.
-
-[![Three views of the same SrTiO₃ unit cell. The original is on the left, a metallic render with a TiO₆ outline is in the middle, and a render with metallic Sr, glass Ti, and translucent blue TiO₆ faces is on the right.](assets/perovskite-comparison.webp)](assets/perovskite-comparison.webp)
-
-All three Ycrystal renders share the same camera and show equivalent atoms on the
-cell boundary. The left panel shows the default view. The middle panel uses
-metallic finishes and side lighting, hides Sr–O bonds, and outlines the TiO₆ octahedron.
-The right panel uses glass for Ti and fills the octahedron with translucent blue
-faces. [Regenerate the default view](development/documentation.md#visual-assets).
 
 The Python interfaces are evolving developer functionality. They do not currently
 carry a stable public API guarantee. This site is built from the repository and

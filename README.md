@@ -8,15 +8,27 @@
 [![Colorblind Friendly](https://img.shields.io/badge/Colorblind-Friendly-0077B6)](docs/guide/appearance.md#choosing-colours)
 [![CI](https://github.com/ymatterlab/ycrystal/actions/workflows/ci.yml/badge.svg)](https://github.com/ymatterlab/ycrystal/actions/workflows/ci.yml)
 [![Version: 0.5.0](https://img.shields.io/badge/version-0.5.0-blue.svg)](CHANGELOG.md)
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24403163-1682D4.svg)](https://doi.org/10.5281/zenodo.24403163)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24403162-1682D4.svg)](https://doi.org/10.5281/zenodo.24403162)
 [![Platforms: Linux | macOS | Windows](https://img.shields.io/badge/platforms-Linux%20%7C%20macOS%20%7C%20Windows-lightgrey.svg)](docs/guide/support.md)
 [![Python 3.12 | 3.13 | 3.14](https://img.shields.io/badge/python-3.12%20%7C%203.13%20%7C%203.14-3776AB.svg)](docs/guide/support.md)
 [![Renderer: POV-Ray 3.7](https://img.shields.io/badge/renderer-POV--Ray%203.7-5A2D82.svg)](https://www.povray.org/)
 [![Code style: Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
 
+[![Three renders of the same SrTiO₃ unit cell showing the default view, a metallic TiO₆ outline, and translucent blue TiO₆ faces with glass Ti.](docs/assets/perovskite-comparison.webp)](docs/assets/perovskite-comparison.webp)
+
+One SrTiO₃ unit cell rendered by Ycrystal from the same camera angle. From left to
+right, the panels show the default rendering, metallic finishes with a TiO₆ outline,
+and glass Ti with translucent blue TiO₆ faces.
+
 Ycrystal prepares reproducible crystal-structure figures and renders them with
-[POV-Ray](https://www.povray.org/), on Linux, macOS, and Windows. It has two faces that
-share one scene model and one renderer:
+[POV-Ray](https://www.povray.org/), on Linux, macOS, and Windows.
+
+**Why Ycrystal, if you already use VESTA?** For figures you must reproduce or make in
+bulk: a style saved once is applied unchanged to other structures, whole series render
+from a script without a display, and each figure can be saved as a snapshot that
+renders it again later.
+
+It has two faces that share one scene model and one renderer:
 
 - **One figure, designed by eye: the desktop application** (PySide6 + VTK). Open a
   structure, frame it, and design its look interactively, with a live view and a
@@ -32,12 +44,6 @@ share one scene model and one renderer:
 
 A look designed in the window can be saved as a style and reused unchanged on the
 command line, so figures made by hand and figures made in bulk match.
-
-[![Three renders of the same SrTiO₃ unit cell showing the default view, a metallic TiO₆ outline, and translucent blue TiO₆ faces with glass Ti.](docs/assets/perovskite-comparison.webp)](docs/assets/perovskite-comparison.webp)
-
-One SrTiO₃ unit cell from the same camera angle. From left to right, the panels
-show the default rendering, metallic finishes with a TiO₆ outline, and glass Ti
-with translucent blue TiO₆ faces.
 
 ## Features
 
@@ -240,28 +246,33 @@ Windows (both with POV-Ray), and builds documentation separately. See
 
 ## How to cite
 
-Until a journal article is available, please cite the archived software. Version 0.4.0
-is on Zenodo:
+Until a journal article is available, please cite the software archive on Zenodo. The
+DOI below stands for all versions of Ycrystal and always leads to the newest archived
+release. Please give the version you used: `ycrystal --version` prints it, and the
+provenance record of a saved figure stores it (`generator`).
 
 > Fang, Y.-W. (2026). *Ycrystal: reproducible ray-traced crystal visualization with
-> transferable styles and automated workflows* (version v0.4.0) [Computer software].
-> Zenodo. https://doi.org/10.5281/zenodo.24403163
+> transferable styles and automated workflows* (version v0.5.0) [Computer software].
+> Zenodo. https://doi.org/10.5281/zenodo.24403162
 
 ```bibtex
 @software{Fang2026Ycrystal,
   author    = {Fang, Yue-Wen},
   title     = {Ycrystal: reproducible ray-traced crystal visualization with
                transferable styles and automated workflows},
-  version   = {v0.4.0},
+  version   = {v0.5.0},
   year      = {2026},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.24403163},
-  url       = {https://doi.org/10.5281/zenodo.24403163}
+  doi       = {10.5281/zenodo.24403162},
+  url       = {https://doi.org/10.5281/zenodo.24403162}
 }
 ```
 
-This DOI identifies version 0.4.0 (Git tag `v0.4.0`). If you used another version,
-please name it as well.
+Each archived release also has a DOI of its own, listed on the
+[Zenodo page](https://doi.org/10.5281/zenodo.24403162); use it to point to exactly one
+version: version 0.5.0 is
+[10.5281/zenodo.24510571](https://doi.org/10.5281/zenodo.24510571), version 0.4.0 is
+[10.5281/zenodo.24403163](https://doi.org/10.5281/zenodo.24403163).
 
 ## Author
 
