@@ -48,7 +48,12 @@ for the release containing each feature.
    install it once by hand (wizard, Start menu, a preview), and attach
    `Ycrystal-X.Y.Z-windows-x64-setup.exe` to the GitHub release. It is not signed; see
    [Windows installer](windows-installer.md#releasing).
-6. Record the results in `docs/PROGRESS.md` and in the checklist below, marking each
+6. Archive the release on Zenodo as a new version of the Ycrystal record (concept DOI
+   [10.5281/zenodo.24403162](https://doi.org/10.5281/zenodo.24403162), which always
+   leads to the newest version), with the tagged source and the release artifacts. Then
+   set the version in the README's *How to cite* section (text and BibTeX) to the new
+   release. Users cite that section, so it must name the current release.
+7. Record the results in `docs/PROGRESS.md` and in the checklist below, marking each
    item passed, failed, or unverified.
 
 ## Checklist for 0.5.0
@@ -63,6 +68,7 @@ v0.5.0 or newer. Older projects and styles open with the legend disabled.
 | Local release audit | Passed | On macOS, 933 passed and 10 Windows-only skips in the headless suite at `c2fa44a`; strict docs, pre-commit, and fresh offline source and wheel installs passed. Real Qt desktop tests could not run in that session |
 | Windows desktop and installer by hand | Maintainer reported working | 24 November 2026 |
 | Release artifacts and CI | See release record | [v0.5.0 release](https://github.com/ymatterlab/ycrystal/releases/tag/v0.5.0) |
+| Zenodo archive | Done (3 December 2026) | Version DOI [10.5281/zenodo.24510571](https://doi.org/10.5281/zenodo.24510571) (source archive and Windows installer) under concept DOI 10.5281/zenodo.24403162; the README cites the concept DOI with v0.5.0 |
 
 ## Checklist for 0.4.0
 
