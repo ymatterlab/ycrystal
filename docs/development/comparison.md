@@ -45,12 +45,14 @@ come **only from documentation** and nothing in them was tested.
 | Licence; systems | MIT; Linux, macOS (Apple silicon), and Windows 11 from source (Windows tested on one computer); public repository (Y11) | Free for academic and non-commercial use, closed source; Windows, macOS, Linux (V9) | OVITO Basic and the Python module MIT, OVITO Pro proprietary; Windows, Linux, macOS (Apple silicon) (O10) | MIT; Windows, macOS, Linux (Flatpak) (C9) |
 
 Things Ycrystal does **not** do, in contrast to at least one of the others according to
-their documentation: vector graphics, polyhedra, volumetric data and isosurfaces
-(VESTA (V2); CView (C1)), and analysis pipelines or trajectories (OVITO (O4); CView
-(C1)). Ycrystal is a figure tool for periodic crystal structures. The case for it rests
-on the integrated workflow: a style designed in the window, transferred with an
-explicit element mapping, deterministic views, batch rendering, and self-contained
-snapshots with provenance. It does not rest on any single feature being unique.
+their documentation: vector graphics, volumetric data and isosurfaces (VESTA (V2);
+CView (C1)), and analysis pipelines or trajectories (OVITO (O4); CView (C1)).
+Coordination polyhedra, also missing when this comparison was made, were added later
+on `main` and are not yet in a release ([controls](../guide/controls.md);
+`tests/test_polyhedra.py`). Ycrystal is a figure tool for periodic crystal
+structures. The case for it rests on the integrated workflow: a style designed in the
+window, transferred with an explicit element mapping, deterministic views, batch
+rendering, and self-contained snapshots with provenance. It does not rest on any single feature being unique.
 
 ## Sources
 
