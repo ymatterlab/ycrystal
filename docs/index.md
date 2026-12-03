@@ -8,6 +8,13 @@ rendering the current view with [POV-Ray](https://www.povray.org/). The live int
 uses PySide6 and VTK; the exported scene keeps the same orthographic camera and
 displayed atoms.
 
+**Why Ycrystal, if you already use VESTA?** For figures you must reproduce or make in
+bulk: a [style](guide/examples.md#apply-a-style-from-the-command-line) saved once is
+applied unchanged to other structures, whole
+[series render from a script](guide/examples.md#render-a-series-from-a-manifest)
+without a display, and each figure can be saved as a
+[snapshot](guide/reproducibility.md) that renders it again later.
+
 **Early development.** You can open POSCAR/CONTCAR, CIF, and Quantum ESPRESSO
 inputs ([any `ibrav`](guide/qe-lattices.md)), save self-contained `.ycrystal` projects,
 navigate, select and hide
