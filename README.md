@@ -21,14 +21,8 @@ right, the panels show the default rendering, metallic finishes with a TiO₆ ou
 and glass Ti with translucent blue TiO₆ faces.
 
 Ycrystal prepares reproducible crystal-structure figures and renders them with
-[POV-Ray](https://www.povray.org/), on Linux, macOS, and Windows.
-
-**Why Ycrystal, if you already use VESTA?** For figures you must reproduce or make in
-bulk: a style saved once is applied unchanged to other structures, whole series render
-from a script without a display, and each figure can be saved as a snapshot that
-renders it again later.
-
-It has two faces that share one scene model and one renderer:
+[POV-Ray](https://www.povray.org/), on Linux, macOS, and Windows. It has two faces that
+share one scene model and one renderer:
 
 - **One figure, designed by eye: the desktop application** (PySide6 + VTK). Open a
   structure, frame it, and design its look interactively, with a live view and a
@@ -44,6 +38,13 @@ It has two faces that share one scene model and one renderer:
 
 A look designed in the window can be saved as a style and reused unchanged on the
 command line, so figures made by hand and figures made in bulk match.
+
+## Why Ycrystal?
+
+If you already use VESTA: Ycrystal is for figures you must reproduce or make in bulk.
+A style saved once is applied unchanged to other structures, whole series render from a
+script without a display, and each figure can be saved as a snapshot that renders it
+again later.
 
 ## Features
 
