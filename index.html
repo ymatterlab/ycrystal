@@ -1354,11 +1354,33 @@
 
 <h1 id="ycrystal">Ycrystal<a class="headerlink" href="#ycrystal" title="Permanent link">&para;</a></h1>
 <p><img alt="Ycrystal logo: a Y-shaped molecule next to the word crystal" src="assets/logo_horizontal.png" width="480" /></p>
-<p>Ycrystal is a desktop application for Linux, macOS, and Windows for composing crystal-structure
-figures and
-rendering the current view with <a href="https://www.povray.org/">POV-Ray</a>. The live interface
-uses PySide6 and VTK; the exported scene keeps the same orthographic camera and
-displayed atoms.</p>
+<p><a href="assets/perovskite-comparison.webp"><img alt="Three views of the same SrTiO₃ unit cell. The original is on the left, a metallic render with a TiO₆ outline is in the middle, and a render with metallic Sr, glass Ti, and translucent blue TiO₆ faces is on the right." src="assets/perovskite-comparison.webp" /></a></p>
+<p>All three Ycrystal renders share the same camera and show equivalent atoms on the
+cell boundary. The left panel shows the default view. The middle panel uses
+metallic finishes and side lighting, hides Sr–O bonds, and outlines the TiO₆ octahedron.
+The right panel uses glass for Ti and fills the octahedron with translucent blue
+faces. <a href="development/documentation.html#visual-assets">Regenerate the default view</a>.</p>
+<p>Ycrystal prepares reproducible crystal-structure figures and renders them with
+<a href="https://www.povray.org/">POV-Ray</a>, on Linux, macOS, and Windows. There are two ways in,
+sharing one scene model and one renderer:</p>
+<ul>
+<li><strong>One figure, designed by eye: the desktop application.</strong> Frame a structure and
+  design its look in a live view (PySide6 and VTK); the rendered scene keeps the same
+  orthographic camera and displayed atoms. <em>First steps:</em>
+  <a href="guide/install.html">install</a>, then follow
+  <a href="guide/first-figure.html">Your first crystal figure</a>.</li>
+<li><strong>Many figures, from a script: the command line.</strong> Render without a window: apply a
+  saved style to other structures, fix the view and scale, and render whole series
+  from one JSON manifest. <em>First steps:</em> <a href="guide/install.html">install</a>, then
+  <a href="guide/examples.html#render-without-a-window">render without a window</a> and
+  <a href="guide/examples.html#render-a-series-from-a-manifest">render a series from a manifest</a>.</li>
+</ul>
+<p><strong>Why Ycrystal, if you already use VESTA?</strong> For figures you must reproduce or make in
+bulk: a <a href="guide/examples.html#apply-a-style-from-the-command-line">style</a> saved once is
+applied unchanged to other structures, whole
+<a href="guide/examples.html#render-a-series-from-a-manifest">series render from a script</a>
+without a display, and each figure can be saved as a
+<a href="guide/reproducibility.html">snapshot</a> that renders it again later.</p>
 <p><strong>Early development.</strong> You can open POSCAR/CONTCAR, CIF, and Quantum ESPRESSO
 inputs (<a href="guide/qe-lattices.html">any <code>ibrav</code></a>), save self-contained <code>.ycrystal</code> projects,
 navigate, select and hide
@@ -1386,12 +1408,6 @@ the Windows installer and tagged source. These pages follow <code>main</code>. S
 <li>See <a href="guide/troubleshooting.html">troubleshooting and limitations</a> and the
   <a href="PROGRESS.html">progress record and roadmap</a> for the current scope and evidence.</li>
 </ul>
-<p><a href="assets/perovskite-comparison.webp"><img alt="Three views of the same SrTiO₃ unit cell. The original is on the left, a metallic render with a TiO₆ outline is in the middle, and a render with metallic Sr, glass Ti, and translucent blue TiO₆ faces is on the right." src="assets/perovskite-comparison.webp" /></a></p>
-<p>All three Ycrystal renders share the same camera and show equivalent atoms on the
-cell boundary. The left panel shows the default view. The middle panel uses
-metallic finishes and side lighting, hides Sr–O bonds, and outlines the TiO₆ octahedron.
-The right panel uses glass for Ti and fills the octahedron with translucent blue
-faces. <a href="development/documentation.html#visual-assets">Regenerate the default view</a>.</p>
 <p>The Python interfaces are evolving developer functionality. They do not currently
 carry a stable public API guarantee. This site is built from the repository and
 published at <a href="https://ymatterlab.github.io/ycrystal/">ymatterlab.github.io/ycrystal</a>.</p>
