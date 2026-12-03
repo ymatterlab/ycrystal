@@ -14,6 +14,12 @@
 [![Renderer: POV-Ray 3.7](https://img.shields.io/badge/renderer-POV--Ray%203.7-5A2D82.svg)](https://www.povray.org/)
 [![Code style: Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
 
+[![Three renders of the same SrTiO₃ unit cell showing the default view, a metallic TiO₆ outline, and translucent blue TiO₆ faces with glass Ti.](docs/assets/perovskite-comparison.webp)](docs/assets/perovskite-comparison.webp)
+
+One SrTiO₃ unit cell rendered by Ycrystal from the same camera angle. From left to
+right, the panels show the default rendering, metallic finishes with a TiO₆ outline,
+and glass Ti with translucent blue TiO₆ faces.
+
 Ycrystal prepares reproducible crystal-structure figures and renders them with
 [POV-Ray](https://www.povray.org/), on Linux, macOS, and Windows. It has two faces that
 share one scene model and one renderer:
@@ -27,12 +33,6 @@ share one scene model and one renderer:
 
 A look designed in the window can be saved as a style and reused unchanged on the
 command line, so figures made by hand and figures made in bulk match.
-
-[![Three renders of the same SrTiO₃ unit cell showing the default view, a metallic TiO₆ outline, and translucent blue TiO₆ faces with glass Ti.](docs/assets/perovskite-comparison.webp)](docs/assets/perovskite-comparison.webp)
-
-One SrTiO₃ unit cell from the same camera angle. From left to right, the panels
-show the default rendering, metallic finishes with a TiO₆ outline, and glass Ti
-with translucent blue TiO₆ faces.
 
 ## Features
 

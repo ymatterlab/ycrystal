@@ -2,6 +2,14 @@
 
 ![Ycrystal logo: a Y-shaped molecule next to the word crystal](assets/logo_horizontal.png){ width="480" }
 
+[![Three views of the same SrTiO₃ unit cell. The original is on the left, a metallic render with a TiO₆ outline is in the middle, and a render with metallic Sr, glass Ti, and translucent blue TiO₆ faces is on the right.](assets/perovskite-comparison.webp)](assets/perovskite-comparison.webp)
+
+All three Ycrystal renders share the same camera and show equivalent atoms on the
+cell boundary. The left panel shows the default view. The middle panel uses
+metallic finishes and side lighting, hides Sr–O bonds, and outlines the TiO₆ octahedron.
+The right panel uses glass for Ti and fills the octahedron with translucent blue
+faces. [Regenerate the default view](development/documentation.md#visual-assets).
+
 Ycrystal is a desktop application for Linux, macOS, and Windows for composing crystal-structure
 figures and
 rendering the current view with [POV-Ray](https://www.povray.org/). The live interface
@@ -35,14 +43,6 @@ the Windows installer and tagged source. These pages follow `main`. See the
   [Python examples](development/examples.md), or consult the [API reference](reference/index.md).
 - See [troubleshooting and limitations](guide/troubleshooting.md) and the
   [progress record and roadmap](PROGRESS.md) for the current scope and evidence.
-
-[![Three views of the same SrTiO₃ unit cell. The original is on the left, a metallic render with a TiO₆ outline is in the middle, and a render with metallic Sr, glass Ti, and translucent blue TiO₆ faces is on the right.](assets/perovskite-comparison.webp)](assets/perovskite-comparison.webp)
-
-All three Ycrystal renders share the same camera and show equivalent atoms on the
-cell boundary. The left panel shows the default view. The middle panel uses
-metallic finishes and side lighting, hides Sr–O bonds, and outlines the TiO₆ octahedron.
-The right panel uses glass for Ti and fills the octahedron with translucent blue
-faces. [Regenerate the default view](development/documentation.md#visual-assets).
 
 The Python interfaces are evolving developer functionality. They do not currently
 carry a stable public API guarantee. This site is built from the repository and
