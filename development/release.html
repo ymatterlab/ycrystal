@@ -1680,7 +1680,12 @@ examples.
    install it once by hand (wizard, Start menu, a preview), and attach
    <code>Ycrystal-X.Y.Z-windows-x64-setup.exe</code> to the GitHub release. It is not signed; see
    <a href="windows-installer.html#releasing">Windows installer</a>.
-6. Record the results in <code>docs/PROGRESS.md</code> and in the checklist below, marking each
+6. Archive the release on Zenodo as a new version of the Ycrystal record (concept DOI
+   <a href="https://doi.org/10.5281/zenodo.24403162">10.5281/zenodo.24403162</a>, which always
+   leads to the newest version), with the tagged source and the release artifacts. Then
+   set the version in the README's <em>How to cite</em> section (text and BibTeX) to the new
+   release. Users cite that section, so it must name the current release.
+7. Record the results in <code>docs/PROGRESS.md</code> and in the checklist below, marking each
    item passed, failed, or unverified.</p>
 </li>
 </ol>
@@ -1716,6 +1721,11 @@ v0.5.0 or newer. Older projects and styles open with the legend disabled.</p>
 <td>Release artifacts and CI</td>
 <td>See release record</td>
 <td><a href="https://github.com/ymatterlab/ycrystal/releases/tag/v0.5.0">v0.5.0 release</a></td>
+</tr>
+<tr>
+<td>Zenodo archive</td>
+<td>Done (3 December 2026)</td>
+<td>Version DOI <a href="https://doi.org/10.5281/zenodo.24510571">10.5281/zenodo.24510571</a> (source archive and Windows installer) under concept DOI 10.5281/zenodo.24403162; the README cites the concept DOI with v0.5.0</td>
 </tr>
 </tbody>
 </table>
