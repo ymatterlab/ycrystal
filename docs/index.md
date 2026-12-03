@@ -2,11 +2,20 @@
 
 ![Ycrystal logo: a Y-shaped molecule next to the word crystal](assets/logo_horizontal.png){ width="480" }
 
-Ycrystal is a desktop application for Linux, macOS, and Windows for composing crystal-structure
-figures and
-rendering the current view with [POV-Ray](https://www.povray.org/). The live interface
-uses PySide6 and VTK; the exported scene keeps the same orthographic camera and
-displayed atoms.
+Ycrystal prepares reproducible crystal-structure figures and renders them with
+[POV-Ray](https://www.povray.org/), on Linux, macOS, and Windows. There are two ways in,
+sharing one scene model and one renderer:
+
+- **One figure, designed by eye: the desktop application.** Frame a structure and
+  design its look in a live view (PySide6 and VTK); the rendered scene keeps the same
+  orthographic camera and displayed atoms. *First steps:*
+  [install](guide/install.md), then follow
+  [Your first crystal figure](guide/first-figure.md).
+- **Many figures, from a script: the command line.** Render without a window: apply a
+  saved style to other structures, fix the view and scale, and render whole series
+  from one JSON manifest. *First steps:* [install](guide/install.md), then
+  [render without a window](guide/examples.md#render-without-a-window) and
+  [render a series from a manifest](guide/examples.md#render-a-series-from-a-manifest).
 
 **Early development.** You can open POSCAR/CONTCAR, CIF, and Quantum ESPRESSO
 inputs ([any `ibrav`](guide/qe-lattices.md)), save self-contained `.ycrystal` projects,
