@@ -15,8 +15,14 @@
 [![Code style: Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
 
 Ycrystal prepares reproducible crystal-structure figures and renders them with
-[POV-Ray](https://www.povray.org/), on Linux, macOS, and Windows. It has two faces that
-share one scene model and one renderer:
+[POV-Ray](https://www.povray.org/), on Linux, macOS, and Windows.
+
+**Why Ycrystal, if you already use VESTA?** For figures you must reproduce or make in
+bulk: a style saved once is applied unchanged to other structures, whole series render
+from a script without a display, and each figure can be saved as a snapshot that
+renders it again later.
+
+It has two faces that share one scene model and one renderer:
 
 - a **desktop application** (PySide6 + VTK) to open a structure, frame it, and design
   its look interactively, with a live view and a POV-Ray preview;
